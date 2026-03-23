@@ -1,0 +1,4 @@
+en:
+  discourse_npc_avatar:
+    name: "NPC Avatar"
+    description: "Automatically assigns an NPC Wojak avatar to users without a profile image"
